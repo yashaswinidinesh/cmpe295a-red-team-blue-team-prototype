@@ -122,3 +122,7 @@ The attacker work (Yashaswini) goes in `src/rtbt/attackers/`: subclass `Attacker
 - `docs/PORTABILITY_CHECKLIST.md`: signable proof (currently unsigned) that macOS and Windows actually work.
 - `docs/REQUIREMENTS_TRACEABILITY.md`: section-by-section status against the full build specification.
 - `CHANGELOG.md`: what changed from the original prototype this was rebuilt from.
+
+## License
+
+The original AgentGuard project code and documentation are licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: `Apache-2.0`). Third-party material remains subject to its respective license terms; see [Third-party notices](docs/THIRD_PARTY_NOTICES.md). External model weights and services are not relicensed by this repository's license and retain their own terms.
